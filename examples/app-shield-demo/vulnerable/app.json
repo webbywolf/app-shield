@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "shield-demo",
+    "slug": "shield-demo",
+    "scheme": "shielddemo",
+    "ios": {
+      "infoPlist": {
+        "NSAppTransportSecurity": { "NSAllowsArbitraryLoads": true }
+      }
+    },
+    "extra": {
+      "paymentsApiSecret": "fixture-only-2222-not-a-real-value"
+    }
+  }
+}

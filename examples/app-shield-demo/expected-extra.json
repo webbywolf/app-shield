@@ -1,0 +1,32 @@
+{
+  "comment": "Planted flaws and near-misses in files that cannot carry a marker comment. The tests add these to the markers found in the source files.",
+  "vulnerable": [
+    {
+      "rule": "NET002",
+      "file": "app.json",
+      "line": 8
+    },
+    {
+      "rule": "SEC002",
+      "file": "app.json",
+      "line": 12
+    },
+    {
+      "rule": "REL001",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 4
+    },
+    {
+      "rule": "NET002",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 5
+    }
+  ],
+  "fixed_near_miss": [
+    {
+      "rule": "NET002",
+      "file": "android/app/src/main/AndroidManifest.xml",
+      "line": 4
+    }
+  ]
+}

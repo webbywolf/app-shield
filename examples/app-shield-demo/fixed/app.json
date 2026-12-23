@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "shield-demo",
+    "slug": "shield-demo",
+    "scheme": "shielddemo",
+    "ios": {
+      "associatedDomains": ["applinks:app.shield-demo.invalid"]
+    },
+    "extra": {
+      "apiBase": "https://api.shield-demo.invalid/v1"
+    }
+  }
+}
